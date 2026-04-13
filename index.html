@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de envíos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Sistema de envíos</h2>
+
+    <input type="number" id="weight" placeholder="Ingresa el peso (kg)">
+
+    <select id="isInternational">
+      <option value="false">Nacional</option>
+      <option value="true">Internacional</option>
+    </select>
+
+    <select id="isUrgent">
+      <option value="false">Normal</option>
+      <option value="true">Urgente</option>
+    </select>
+
+    <button onclick="calcularEnvio()">Verificar envío</button>
+
+    <div id="resultado" class="result"></div>
+  </div>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
